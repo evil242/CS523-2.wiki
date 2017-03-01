@@ -1,5 +1,7 @@
 Welcome to the CS523-2 wiki!
+
 Project tasks:
+
 1. simple project genome.
   1. Using circa 2000 ga_war.c to wrap head around GA.
 
